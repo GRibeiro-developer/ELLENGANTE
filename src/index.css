@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/*
+ * Tokens de design e estilos base da marca ELLENGANTE.
+ * Todo o restante da estilização deve ser feito com classes utilitárias do Tailwind CSS.
+ */
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-brand-bg: #FAFAFA;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-ink: #111111;
+  --color-brand-graphite: #3F3F46;
+  --color-brand-muted: #71717A;
+  --color-brand-border: #E5E5E5;
+  --color-brand-accent: #18181B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-ink);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
